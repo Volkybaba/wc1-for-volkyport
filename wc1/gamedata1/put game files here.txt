@@ -1,0 +1,4 @@
+Put your Wing Commander game files here.
+Copy the GAMEDAT contents of your own Wing Commander (1990) into this folder.
+The launcher copies the wc1-modern binary here on each launch.
+Do NOT delete this folder.

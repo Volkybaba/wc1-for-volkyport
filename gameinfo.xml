@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./Wing Commander I.sh</path>
+    <name>Wing Commander I</name>
+    <image>./wc1/wc1.png</image>
+    <desc>Wing Commander (1990). Native aarch64 SDL2 source port. Game data not included.</desc>
+    <releasedate>1990</releasedate>
+    <developer>Origin Systems</developer>
+    <publisher>Origin Systems</publisher>
+    <genre>Space Combat Sim</genre>
+  </game>
+</gameList>

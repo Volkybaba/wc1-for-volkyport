@@ -1,0 +1,42 @@
+{
+  "attr": {
+    "arch": [
+      "aarch64"
+    ],
+    "availability": "paid",
+    "desc": "Wing Commander (1990, Origin). Native aarch64 SDL2 source port (wc1-re). No game data included.",
+    "desc_md": null,
+    "exp": false,
+    "genres": [
+      "action",
+      "arcade",
+      "simulation"
+    ],
+    "image": {
+      "covers": [
+        "cover.png"
+      ],
+      "screenshot": "screenshot.png",
+      "thumbnail": null,
+      "video": null
+    },
+    "inst": "Requires your own Wing Commander game files. After installing the port, copy the GAMEDAT contents of your Wing Commander (1990) into wc1/gamedata1/. On launch the binary is copied into gamedata1/ automatically.",
+    "inst_md": null,
+    "min_glibc": "2.17",
+    "porter": [
+      "Volkan",
+      "t0b10"
+    ],
+    "reqs": [],
+    "rtr": false,
+    "runtime": [],
+    "title": "Wing Commander I"
+  },
+  "items": [
+    "Wing Commander I.sh",
+    "wc1"
+  ],
+  "items_opt": [],
+  "name": "wc1.zip",
+  "version": 4
+}
