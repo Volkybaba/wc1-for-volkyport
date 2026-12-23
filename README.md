@@ -2,6 +2,8 @@
 
 # Wing Commander I
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Wing Commander (1990) — yerel aarch64 SDL2 kaynak portu (wc1-re). Oyun dosyalari pakete DAHIL DEGILDIR — kendi yasal kopyanizi kullanmalisiniz.
